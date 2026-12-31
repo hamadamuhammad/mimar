@@ -192,7 +192,7 @@
 
   <!-- Footer -->
   <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500 no-print mt-8">
-    <strong class="text-[#004785]">Mimar International</strong> | Electrical Department — HAMADA MUHAMMAD 
+    <strong class="text-[#004785]">Mimar International</strong> | Electrical Department — Eng. Moustafa Zahran
     <span class="mx-2">•</span>
     نظام إدارة المخزون والمشروعات
   </footer>
@@ -288,8 +288,16 @@
           <input id="itemUnit" type="text" placeholder="قطعة / متر / لفة" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-600 mb-1">الرصيد الحالي *</label>
-          <input id="itemQty" type="number" step="any" required class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+          <label class="block text-xs font-bold text-slate-600 mb-1">الرصيد الجديد *</label>
+          <input id="itemNewQty" type="number" step="any" min="0" value="0" oninput="updateTotalQty()" required class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-600 mb-1">الرصيد المرتجع *</label>
+          <input id="itemReturnedQty" type="number" step="any" min="0" value="0" oninput="updateTotalQty()" required class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-[#004785] mb-1">إجمالي المخزون (تلقائي)</label>
+          <input id="itemQty" type="number" step="any" readonly class="w-full px-3 py-2 rounded-lg border border-sky-200 bg-sky-50 font-extrabold text-[#004785]" />
         </div>
         <div>
           <label class="block text-xs font-bold text-slate-600 mb-1">حد الطلب (التنبيه)</label>
@@ -331,6 +339,13 @@
             </select>
           </div>
           <div>
+            <label class="block text-[11px] font-bold text-slate-600 mb-1">بند المخزون</label>
+            <select id="movStockType" class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs bg-white font-bold">
+              <option value="new">جديد</option>
+              <option value="returned">مرتجع</option>
+            </select>
+          </div>
+          <div>
             <label class="block text-[11px] font-bold text-slate-600 mb-1">الكمية</label>
             <input id="movQty" type="number" step="any" min="0.01" class="w-24 px-3 py-1.5 rounded-lg border border-slate-300 text-xs" />
           </div>
@@ -367,11 +382,11 @@
     const AUTH_KEY = 'mimar_admin_creds_v1';
 
     const DEFAULT_PROJECTS = [
-      { id: 'marwa_balcony', name: 'Marwa Balcony', desc: 'أعمال الإنارة والتمديدات الكهربائية - بلكونه المروة' },
+      { id: 'marwa_balcony', name: 'Marwa Balcony', desc: 'أعمال الإنارة والتمديدات الكهربائية - شرفة المروة' },
       { id: 'shamia', name: 'Shamia', desc: 'مهمات وقطع كهربائية - مشروع الشامية' },
-      { id: 'escalator', name: 'Escalator', desc: 'قطع غيار ولمبات السلالم الكهربائية' },
+      { id: 'escalator', name: 'Escalator', desc: 'قطع غيار ولوحات السلالم الكهربائية' },
       { id: 'mci_parts', name: 'Mci Parts', desc: 'قطع الغيار والمكونات الكهربائية MCI' },
-      { id: 'light_poles', name: 'Light Poles', desc: 'أعمدة الإنارة والكشافات والفيوز بوكس' },
+      { id: 'light_poles', name: 'Light Poles', desc: 'أعمدة الإنارة والكشافات والإكسسوارات' },
       { id: 'parapet', name: 'Parapet', desc: 'إنارة وتمديدات الدروة العلوية' }
     ];
 
@@ -715,6 +730,12 @@
       handleSearch();
     }
 
+    function updateTotalQty() {
+      const n = parseFloat(document.getElementById('itemNewQty').value) || 0;
+      const r = parseFloat(document.getElementById('itemReturnedQty').value) || 0;
+      document.getElementById('itemQty').value = n + r;
+    }
+
     function openItemModal(itemId, forcedProjectId) {
       if (forcedProjectId) activeProjectId = forcedProjectId;
       activeItemId = itemId;
@@ -724,13 +745,17 @@
       const item = itemId ? appData.items.find(i => i.id === itemId) : null;
       document.getElementById('itemModalTitle').textContent = item ? `كارت الصنف: ${item.name}` : 'إضافة صنف جديد';
 
-      const inputs = ['itemCode','itemName','itemCategory','itemUnit','itemQty','itemMinQty','itemLocation','itemSupplier','itemNotes'];
+      const inputs = ['itemCode','itemName','itemCategory','itemUnit','itemNewQty','itemReturnedQty','itemMinQty','itemLocation','itemSupplier','itemNotes'];
       if (item) {
+        const newQ = item.newQty !== undefined ? Number(item.newQty) : Number(item.qty || 0);
+        const retQ = item.returnedQty !== undefined ? Number(item.returnedQty) : 0;
         document.getElementById('itemCode').value = item.code || '';
         document.getElementById('itemName').value = item.name || '';
         document.getElementById('itemCategory').value = item.category || '';
         document.getElementById('itemUnit').value = item.unit || '';
-        document.getElementById('itemQty').value = item.qty ?? 0;
+        document.getElementById('itemNewQty').value = newQ;
+        document.getElementById('itemReturnedQty').value = retQ;
+        document.getElementById('itemQty').value = newQ + retQ;
         document.getElementById('itemMinQty').value = item.minQty ?? 0;
         document.getElementById('itemLocation').value = item.location || '';
         document.getElementById('itemSupplier').value = item.supplier || '';
@@ -738,7 +763,10 @@
         document.getElementById('movementSection').classList.remove('hidden');
         renderMovements(item);
       } else {
-        inputs.forEach(id => document.getElementById(id).value = id === 'itemQty' || id === 'itemMinQty' ? 0 : '');
+        inputs.forEach(id => {
+          document.getElementById(id).value = ['itemNewQty','itemReturnedQty','itemMinQty'].includes(id) ? 0 : '';
+        });
+        document.getElementById('itemQty').value = 0;
         document.getElementById('movementSection').classList.add('hidden');
       }
 
@@ -753,12 +781,16 @@
     function saveItem(e) {
       e.preventDefault();
       if (!isAdmin) return;
+      const newQty = parseFloat(document.getElementById('itemNewQty').value) || 0;
+      const returnedQty = parseFloat(document.getElementById('itemReturnedQty').value) || 0;
       const payload = {
         code: document.getElementById('itemCode').value.trim(),
         name: document.getElementById('itemName').value.trim(),
         category: document.getElementById('itemCategory').value.trim(),
         unit: document.getElementById('itemUnit').value.trim(),
-        qty: parseFloat(document.getElementById('itemQty').value) || 0,
+        newQty,
+        returnedQty,
+        qty: newQty + returnedQty,
         minQty: parseFloat(document.getElementById('itemMinQty').value) || 0,
         location: document.getElementById('itemLocation').value.trim(),
         supplier: document.getElementById('itemSupplier').value.trim(),
@@ -774,7 +806,8 @@
           id: 'itm_' + Date.now(),
           projectId: activeProjectId,
           ...payload,
-          movements: [{ date: new Date().toLocaleDateString('ar-EG'), type: 'in', qty: payload.qty, note: 'رصيد افتتاحي' }]
+          movements: [{ date: new Date().toLocaleDateString('ar-EG'), type: 'in', stockType: 'new', qty: newQty, note: 'رصيد افتتاحي جديد' }]
+            .concat(returnedQty > 0 ? [{ date: new Date().toLocaleDateString('ar-EG'), type: 'in', stockType: 'returned', qty: returnedQty, note: 'رصيد افتتاحي مرتجع' }] : [])
         });
         showToast('تمت إضافة الصنف الجديد بنجاح.');
       }
@@ -803,30 +836,45 @@
         tbody.innerHTML = `<tr><td colspan="4" class="px-3 py-4 text-center text-slate-400">لا توجد حركات مسجلة.</td></tr>`;
         return;
       }
-      tbody.innerHTML = movs.slice().reverse().map(m => `
+      tbody.innerHTML = movs.slice().reverse().map(m => {
+        const stLabel = m.stockType === 'returned' ? 'مرتجع' : 'جديد';
+        return `
         <tr>
           <td class="px-3 py-2 text-slate-500">${m.date}</td>
-          <td class="px-3 py-2 font-bold ${m.type === 'in' ? 'text-emerald-700' : 'text-red-600'}">${m.type === 'in' ? 'وارد (+)' : 'منصرف (-)'}</td>
+          <td class="px-3 py-2 font-bold ${m.type === 'in' ? 'text-emerald-700' : 'text-red-600'}">${m.type === 'in' ? 'وارد (+)' : 'منصرف (-)'} - ${stLabel}</td>
           <td class="px-3 py-2 font-bold">${m.qty}</td>
           <td class="px-3 py-2 text-slate-600">${m.note || '-'}</td>
-        </tr>
-      `).join('');
+        </tr>`;
+      }).join('');
     }
 
     function addStockMovement() {
       if (!isAdmin || !activeItemId) return;
       const type = document.getElementById('movType').value;
+      const stockType = document.getElementById('movStockType').value;
       const qty = parseFloat(document.getElementById('movQty').value);
       const note = document.getElementById('movNote').value.trim();
       if (!qty || qty <= 0) return showToast('يرجى إدخال كمية صحيحة.');
 
       const item = appData.items.find(i => i.id === activeItemId);
       if (!item) return;
-      item.qty = type === 'in' ? Number(item.qty) + qty : Math.max(0, Number(item.qty) - qty);
+
+      if (item.newQty === undefined) item.newQty = Number(item.qty || 0);
+      if (item.returnedQty === undefined) item.returnedQty = 0;
+
+      if (stockType === 'returned') {
+        item.returnedQty = type === 'in' ? Number(item.returnedQty) + qty : Math.max(0, Number(item.returnedQty) - qty);
+      } else {
+        item.newQty = type === 'in' ? Number(item.newQty) + qty : Math.max(0, Number(item.newQty) - qty);
+      }
+      item.qty = Number(item.newQty) + Number(item.returnedQty);
+
       if (!item.movements) item.movements = [];
-      item.movements.push({ date: new Date().toLocaleDateString('ar-EG'), type, qty, note });
+      item.movements.push({ date: new Date().toLocaleDateString('ar-EG'), type, stockType, qty, note });
       saveData();
 
+      document.getElementById('itemNewQty').value = item.newQty;
+      document.getElementById('itemReturnedQty').value = item.returnedQty;
       document.getElementById('itemQty').value = item.qty;
       document.getElementById('movQty').value = '';
       document.getElementById('movNote').value = '';
@@ -848,7 +896,9 @@
           'اسم الصنف': i.name,
           'الفئة': i.category || '',
           'الوحدة': i.unit || '',
-          'الرصيد الحالي': i.qty,
+          'جديد': i.newQty !== undefined ? i.newQty : i.qty,
+          'مرتجع': i.returnedQty !== undefined ? i.returnedQty : 0,
+          'إجمالي المخزون': i.qty,
           'حد الطلب': i.minQty || 0,
           'الموقع': i.location || '',
           'المورد': i.supplier || '',
@@ -863,7 +913,9 @@
           'اسم الصنف': i.name,
           'الفئة': i.category || '',
           'الوحدة': i.unit || '',
-          'الرصيد الحالي': i.qty,
+          'جديد': i.newQty !== undefined ? i.newQty : i.qty,
+          'مرتجع': i.returnedQty !== undefined ? i.returnedQty : 0,
+          'إجمالي المخزون': i.qty,
           'حد الطلب': i.minQty || 0,
           'الموقع': i.location || '',
           'المورد': i.supplier || '',

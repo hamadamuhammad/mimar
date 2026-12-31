@@ -1,0 +1,57 @@
+{
+  "projects": [
+    {
+      "id": "marwa_balcony",
+      "name": "Marwa Balcony",
+      "desc": "أعمال الإنارة والتمديدات الكهربائية - شرفة المروة"
+    },
+    {
+      "id": "shamia",
+      "name": "Shamia",
+      "desc": "مهمات وقطع كهربائية - مشروع الشامية"
+    },
+    {
+      "id": "escalator",
+      "name": "Escalator",
+      "desc": "قطع غيار ولوحات السلالم الكهربائية"
+    },
+    {
+      "id": "mci_parts",
+      "name": "Mci Parts",
+      "desc": "قطع الغيار والمكونات الكهربائية MCI"
+    },
+    {
+      "id": "light_poles",
+      "name": "Light Poles",
+      "desc": "أعمدة الإنارة والكشافات والإكسسوارات"
+    },
+    {
+      "id": "parapet",
+      "name": "Parapet",
+      "desc": "إنارة وتمديدات الدروة العلوية"
+    }
+  ],
+  "items": [
+    {
+      "id": "itm_1798717353814",
+      "projectId": "marwa_balcony",
+      "code": "PY000871",
+      "name": "Light Fixture 12 Led",
+      "category": "Led Light",
+      "unit": "Pcs",
+      "qty": 436,
+      "minQty": 10,
+      "location": "",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٣١‏/١٢‏/٢٠٢٦",
+          "type": "in",
+          "qty": 0,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    }
+  ]
+}

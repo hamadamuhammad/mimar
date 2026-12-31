@@ -3,7 +3,7 @@
     {
       "id": "marwa_balcony",
       "name": "Marwa Balcony",
-      "desc": "أعمال الإنارة والتمديدات الكهربائية - بلكونه المروة"
+      "desc": "أعمال الإنارة والتمديدات الكهربائية - شرفة المروة"
     },
     {
       "id": "shamia",
@@ -13,7 +13,7 @@
     {
       "id": "escalator",
       "name": "Escalator",
-      "desc": "قطع غيار ولمبات السلالم الكهربائية"
+      "desc": "قطع غيار ولوحات السلالم الكهربائية"
     },
     {
       "id": "mci_parts",
@@ -23,13 +23,58 @@
     {
       "id": "light_poles",
       "name": "Light Poles",
-      "desc": "أعمدة الإنارة والكشافات والفيوز بوكس"
+      "desc": "أعمدة الإنارة والكشافات والإكسسوارات"
     },
     {
       "id": "parapet",
       "name": "Parapet",
-      "desc": "إنارة وتمديدات ديكور المواضئ وحاجز الروف "
+      "desc": "إنارة وتمديدات الدروة العلوية"
     }
   ],
-  "items": []
+  "items": [
+    {
+      "id": "itm_1798742680845",
+      "projectId": "marwa_balcony",
+      "code": "PY000871",
+      "name": "Light Fixture 12 Led",
+      "newQty": 436,
+      "returnedQty": 0,
+      "openingQty": 436,
+      "qty": 436,
+      "unit": "Pcs",
+      "supplier": "MCI",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٣١‏/١٢‏/٢٠٢٦",
+          "miv": "-",
+          "type": "in",
+          "qty": 436,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798742763705",
+      "projectId": "marwa_balcony",
+      "code": "PY000874",
+      "name": "Light Fixture 11 Led",
+      "newQty": 178,
+      "returnedQty": 0,
+      "openingQty": 178,
+      "qty": 178,
+      "unit": "Pcs",
+      "supplier": "MCI",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٣١‏/١٢‏/٢٠٢٦",
+          "miv": "-",
+          "type": "in",
+          "qty": 178,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    }
+  ]
 }

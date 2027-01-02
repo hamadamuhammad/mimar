@@ -3,7 +3,7 @@
     {
       "id": "marwa_balcony",
       "name": "Marwa Balcony",
-      "desc": "أعمال الإنارة والتمديدات الكهربائية - شرفة المروة"
+      "desc": "أعمال الإنارة والتمديدات الكهربائية - بلكونه المروة"
     },
     {
       "id": "shamia",
@@ -13,7 +13,7 @@
     {
       "id": "escalator",
       "name": "Escalator",
-      "desc": "قطع غيار ولوحات السلالم الكهربائية"
+      "desc": "قطع غيار ولمبات السلالم الكهربائية"
     },
     {
       "id": "mci_parts",
@@ -28,7 +28,7 @@
     {
       "id": "parapet",
       "name": "Parapet",
-      "desc": "إنارة وتمديدات الدروة العلوية"
+      "desc": "إنارة المواضئ وحاجز الروف"
     }
   ],
   "items": [
@@ -46,11 +46,11 @@
       "notes": "",
       "movements": [
         {
-          "date": "٣١‏/١٢‏/٢٠٢٦",
+          "date": "25‏/12‏/2026",
           "miv": "-",
           "type": "in",
           "qty": 436,
-          "note": "رصيد افتتاحي"
+          "note": "رصيد الجرد"
         }
       ]
     },
@@ -68,11 +68,143 @@
       "notes": "",
       "movements": [
         {
-          "date": "٣١‏/١٢‏/٢٠٢٦",
+          "date": "25‏/12‏/2026",
           "miv": "-",
           "type": "in",
           "qty": 178,
-          "note": "رصيد افتتاحي"
+          "note": "رصيد الجرد"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798864311045",
+      "projectId": "marwa_balcony",
+      "code": "PY000877",
+      "name": "Light Fixture 10 Led",
+      "newQty": 203,
+      "returnedQty": 0,
+      "openingQty": 203,
+      "qty": 203,
+      "unit": "Pcs",
+      "supplier": "MCI",
+      "notes": "",
+      "movements": [
+        {
+          "date": "25‏/12‏/2027",
+          "miv": "-",
+          "type": "in",
+          "qty": 203,
+          "note": "رصيد الجرد"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798864368869",
+      "projectId": "marwa_balcony",
+      "code": "PY000880",
+      "name": "Light Fixture  9 Led",
+      "newQty": 353,
+      "returnedQty": 0,
+      "openingQty": 353,
+      "qty": 353,
+      "unit": "Pcs",
+      "supplier": "MCI",
+      "notes": "",
+      "movements": [
+        {
+          "date": "25‏/12‏/2027",
+          "miv": "-",
+          "type": "in",
+          "qty": 353,
+          "note": "رصيد الجرد"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798864436153",
+      "projectId": "marwa_balcony",
+      "code": "PY000883",
+      "name": "Light Fixture 8 Led",
+      "newQty": 180,
+      "returnedQty": 0,
+      "openingQty": 180,
+      "qty": 180,
+      "unit": "Pcs",
+      "supplier": "MCI",
+      "notes": "",
+      "movements": [
+        {
+          "date": "25‏/12‏/2027",
+          "miv": "-",
+          "type": "in",
+          "qty": 180,
+          "note": "رصيد الجرد"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798864525931",
+      "projectId": "marwa_balcony",
+      "code": "PY000886",
+      "name": "Light Fixture 7 Led",
+      "newQty": 149,
+      "returnedQty": 0,
+      "openingQty": 149,
+      "qty": 149,
+      "unit": "Pcs",
+      "supplier": "MCI",
+      "notes": "",
+      "movements": [
+        {
+          "date": "25‏/12‏/2027",
+          "miv": "-",
+          "type": "in",
+          "qty": 149,
+          "note": "رصيد الجرد"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798864601338",
+      "projectId": "marwa_balcony",
+      "code": "PY000889",
+      "name": "Light Fixture 6 Led",
+      "newQty": 82,
+      "returnedQty": 0,
+      "openingQty": 82,
+      "qty": 82,
+      "unit": "Pcs",
+      "supplier": "MCI",
+      "notes": "",
+      "movements": [
+        {
+          "date": "25‏/12‏/2027",
+          "miv": "-",
+          "type": "in",
+          "qty": 82,
+          "note": "رصيد الجرد"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798864666006",
+      "projectId": "marwa_balcony",
+      "code": "PY001086",
+      "name": "Light Fixture 6+ LEDS",
+      "newQty": 34,
+      "returnedQty": 0,
+      "openingQty": 34,
+      "qty": 34,
+      "unit": "Pcs",
+      "supplier": "MCI",
+      "notes": "",
+      "movements": [
+        {
+          "date": "25‏/12‏/2027",
+          "miv": "-",
+          "type": "in",
+          "qty": 34,
+          "note": "رصيد الجرد"
         }
       ]
     }

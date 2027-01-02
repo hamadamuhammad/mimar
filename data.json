@@ -90,7 +90,7 @@
       "notes": "",
       "movements": [
         {
-          "date": "25‏/12‏/2026",
+          "date": "25‏/12‏/2027",
           "miv": "-",
           "type": "in",
           "qty": 203,
@@ -112,7 +112,7 @@
       "notes": "",
       "movements": [
         {
-          "date": "25‏/12‏/2026",
+          "date": "25‏/12‏/2027",
           "miv": "-",
           "type": "in",
           "qty": 353,
@@ -134,7 +134,7 @@
       "notes": "",
       "movements": [
         {
-          "date": "25‏/12‏/2026",
+          "date": "25‏/12‏/2027",
           "miv": "-",
           "type": "in",
           "qty": 180,
@@ -156,7 +156,7 @@
       "notes": "",
       "movements": [
         {
-          "date": "25‏/12‏/2026",
+          "date": "25‏/12‏/2027",
           "miv": "-",
           "type": "in",
           "qty": 149,
@@ -178,7 +178,7 @@
       "notes": "",
       "movements": [
         {
-          "date": "25‏/12‏/2026",
+          "date": "25‏/12‏/2027",
           "miv": "-",
           "type": "in",
           "qty": 82,
@@ -200,318 +200,10 @@
       "notes": "",
       "movements": [
         {
-          "date": "25‏/12‏/2026",
+          "date": "25‏/12‏/2027",
           "miv": "-",
           "type": "in",
           "qty": 34,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866470793",
-      "projectId": "marwa_balcony",
-      "code": "PY000894",
-      "name": "TAP OF BOX 12 LED",
-      "newQty": 380,
-      "returnedQty": 0,
-      "openingQty": 380,
-      "qty": 380,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866536860",
-      "projectId": "marwa_balcony",
-      "code": "PY000931",
-      "name": "TAP OF BOX 11 LED",
-      "newQty": 156,
-      "returnedQty": 0,
-      "openingQty": 156,
-      "qty": 156,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866568938",
-      "projectId": "marwa_balcony",
-      "code": "PY000932",
-      "name": "TAP OF BOX 10 LED",
-      "newQty": 186,
-      "returnedQty": 0,
-      "openingQty": 186,
-      "qty": 186,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866600800",
-      "projectId": "marwa_balcony",
-      "code": "PY000933",
-      "name": "TAP OF BOX 9 LED",
-      "newQty": 315,
-      "returnedQty": 0,
-      "openingQty": 315,
-      "qty": 315,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866623800",
-      "projectId": "marwa_balcony",
-      "code": "PY000934",
-      "name": "TAP OF BOX 8 LED",
-      "newQty": 159,
-      "returnedQty": 0,
-      "openingQty": 159,
-      "qty": 159,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866657022",
-      "projectId": "marwa_balcony",
-      "code": "PY001079",
-      "name": "TAP OF BOX 7 LED",
-      "newQty": 133,
-      "returnedQty": 0,
-      "openingQty": 133,
-      "qty": 133,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866688470",
-      "projectId": "marwa_balcony",
-      "code": "PY001080",
-      "name": "TAP OF BOX 6 LED",
-      "newQty": 95,
-      "returnedQty": 0,
-      "openingQty": 95,
-      "qty": 95,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866753308",
-      "projectId": "marwa_balcony",
-      "code": "PY000896",
-      "name": "LOOPING CABLE 12 LED",
-      "newQty": 425,
-      "returnedQty": 0,
-      "openingQty": 425,
-      "qty": 425,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866809308",
-      "projectId": "marwa_balcony",
-      "code": "PY000935",
-      "name": "LOOPING CABLE 11 LED",
-      "newQty": 119,
-      "returnedQty": 0,
-      "openingQty": 119,
-      "qty": 119,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866838812",
-      "projectId": "marwa_balcony",
-      "code": "PY000936",
-      "name": "LOOPING CABLE 10 LED",
-      "newQty": 156,
-      "returnedQty": 0,
-      "openingQty": 156,
-      "qty": 156,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866860411",
-      "projectId": "marwa_balcony",
-      "code": "PY000937",
-      "name": "LOOPING CABLE 9 LED",
-      "newQty": 306,
-      "returnedQty": 0,
-      "openingQty": 306,
-      "qty": 306,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866881128",
-      "projectId": "marwa_balcony",
-      "code": "PY000938",
-      "name": "LOOPING CABLE 8 LED",
-      "newQty": 155,
-      "returnedQty": 0,
-      "openingQty": 155,
-      "qty": 155,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866927831",
-      "projectId": "marwa_balcony",
-      "code": "PY000966",
-      "name": "LOOPING CABLE 7 LED",
-      "newQty": 131,
-      "returnedQty": 0,
-      "openingQty": 131,
-      "qty": 131,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
-          "note": "رصيد الجرد"
-        }
-      ]
-    },
-    {
-      "id": "itm_1798866956799",
-      "projectId": "marwa_balcony",
-      "code": "PY000975",
-      "name": "LOOPING CABLE 6 LED",
-      "newQty": 65,
-      "returnedQty": 0,
-      "openingQty": 65,
-      "qty": 65,
-      "unit": "Pcs",
-      "supplier": "MCI",
-      "notes": "",
-      "movements": [
-        {
-          "date": "25‏/12‏/2026",
-          "miv": "-",
-          "type": "in",
-          "qty": 0,
           "note": "رصيد الجرد"
         }
       ]

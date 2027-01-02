@@ -515,6 +515,380 @@
           "note": "رصيد الجرد"
         }
       ]
+    },
+    {
+      "id": "itm_1798878918047",
+      "projectId": "light_poles",
+      "code": "800 W",
+      "name": "LIGHT POLE 800W",
+      "newQty": 41,
+      "returnedQty": 18,
+      "openingQty": 0,
+      "qty": 59,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 59,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798878975792",
+      "projectId": "light_poles",
+      "code": "800 W",
+      "name": "TRANSFORMER 800W",
+      "newQty": 41,
+      "returnedQty": 18,
+      "openingQty": 0,
+      "qty": 59,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 59,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879032486",
+      "projectId": "light_poles",
+      "code": "600 W",
+      "name": "LIGHT POLE 600W",
+      "newQty": 10,
+      "returnedQty": 0,
+      "openingQty": 0,
+      "qty": 10,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 10,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879084020",
+      "projectId": "light_poles",
+      "code": "380W",
+      "name": "LIGHT POLE 380W",
+      "newQty": 40,
+      "returnedQty": 2,
+      "openingQty": 0,
+      "qty": 42,
+      "unit": "",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 42,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879144446",
+      "projectId": "light_poles",
+      "code": "345W",
+      "name": "LIGHT POLE 345W",
+      "newQty": 17,
+      "returnedQty": 0,
+      "openingQty": 0,
+      "qty": 17,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 17,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879185670",
+      "projectId": "light_poles",
+      "code": "345W",
+      "name": "LIGHT POLE 345W GREY",
+      "newQty": 0,
+      "returnedQty": 3,
+      "openingQty": 0,
+      "qty": 3,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 3,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879233744",
+      "projectId": "light_poles",
+      "code": "300W",
+      "name": "LIGHT POLE 300W",
+      "newQty": 0,
+      "returnedQty": 1,
+      "openingQty": 0,
+      "qty": 1,
+      "unit": "",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 1,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879283888",
+      "projectId": "light_poles",
+      "code": "200W",
+      "name": "LIGHT POLE 200W",
+      "newQty": 0,
+      "returnedQty": 0,
+      "openingQty": 0,
+      "qty": 0,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 0,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879330477",
+      "projectId": "light_poles",
+      "code": "180W",
+      "name": "LIGHT POLE 180W",
+      "newQty": 4,
+      "returnedQty": 1,
+      "openingQty": 0,
+      "qty": 5,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 5,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879412466",
+      "projectId": "light_poles",
+      "code": "LLP3",
+      "name": "CASE1-A / LLP3",
+      "newQty": 6,
+      "returnedQty": 0,
+      "openingQty": 0,
+      "qty": 6,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 6,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879471184",
+      "projectId": "light_poles",
+      "code": "LLP4",
+      "name": "CASE 9",
+      "newQty": 2,
+      "returnedQty": 0,
+      "openingQty": 0,
+      "qty": 2,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 2,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879509049",
+      "projectId": "light_poles",
+      "code": "LLP1",
+      "name": "CASE6/LLP1",
+      "newQty": 1,
+      "returnedQty": 0,
+      "openingQty": 0,
+      "qty": 1,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 1,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879568381",
+      "projectId": "light_poles",
+      "code": "LLP12",
+      "name": "CASE7-A/LLP12",
+      "newQty": 0,
+      "returnedQty": 3,
+      "openingQty": 0,
+      "qty": 3,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 3,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879621027",
+      "projectId": "light_poles",
+      "code": "LLP11",
+      "name": "CASE7-LLP11",
+      "newQty": 0,
+      "returnedQty": 2,
+      "openingQty": 0,
+      "qty": 2,
+      "unit": "",
+      "supplier": "",
+      "notes": "منهم واحد بدون باب",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 2,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879666015",
+      "projectId": "light_poles",
+      "code": "LLP8",
+      "name": "CASE7/LLP8",
+      "newQty": 0,
+      "returnedQty": 2,
+      "openingQty": 0,
+      "qty": 2,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 2,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879739157",
+      "projectId": "light_poles",
+      "code": "ADAPTOR",
+      "name": "LIGHT POLE ADAPTOR",
+      "newQty": 118,
+      "returnedQty": 0,
+      "openingQty": 0,
+      "qty": 118,
+      "unit": "Pcs",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 118,
+          "note": "رصيد افتتاحي"
+        }
+      ]
+    },
+    {
+      "id": "itm_1798879834759",
+      "projectId": "light_poles",
+      "code": "CABLE",
+      "name": "BLACK CABLE 3*4",
+      "newQty": 875,
+      "returnedQty": 34,
+      "openingQty": 0,
+      "qty": 909,
+      "unit": "MTR",
+      "supplier": "",
+      "notes": "",
+      "movements": [
+        {
+          "date": "٢‏/١‏/٢٠٢٧",
+          "miv": "-",
+          "type": "in",
+          "qty": 909,
+          "note": "رصيد افتتاحي"
+        }
+      ]
     }
   ]
 }

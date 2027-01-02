@@ -147,6 +147,17 @@ index
 
 تصدير Excel عبر xlsx-js-style: تصدير البيانات من اليسار إلى اليمين (LTR) بالعناوين الإنجليزية (Sr, Item Name, Item Code, New Stock, Returned Stock, Total Stock, Unit) مع توسيط النصوص داخل الخلايا.
 
+الملف كدا باظ الله يخرب بيتك
+
+Your HTML file is ready
+
+HTML icon
+index
+ HTML 
+حقك عليّا، كان في خطأ في هروب الشرطات المائلة (escape) داخل escapeRegExp وبوّظ السكربت. تم إصلاحه بالكامل وتوليد نسخة index.html سليمة ومجربة.
+
+لو واجهتك أي مشكلة تانية في التشغيل أو في ميزة معينة داخل الملف، قولي فوراً إيه اللي بيحصل بالظبط وهنظبطه.
+
 
 Limit reached. Resets 2:09 PM
 Limit reached · Resets 2:09 PM
@@ -301,7 +312,6 @@ Analyzing
       background: #475569;
     }
 
-    /* Admin-only elements hidden by default when not logged in */
     .admin-only {
       display: none !important;
     }
@@ -462,7 +472,6 @@ Analyzing
       color: var(--text-muted);
     }
 
-    /* Login Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -556,7 +565,6 @@ Analyzing
       </div>
     </header>
 
-    <!-- Add / Edit Item Form (Admin Only) -->
     <section class="card admin-only-block no-print" id="adminFormCard">
       <div class="card-title" id="formTitle">إضافة صنف جديد إلى المخزون</div>
       <form id="itemForm">
@@ -590,7 +598,6 @@ Analyzing
       </form>
     </section>
 
-    <!-- Main Inventory Card -->
     <section class="card">
       <div class="stats-grid">
         <div class="stat-box">
@@ -643,7 +650,6 @@ Analyzing
     </section>
   </div>
 
-  <!-- Admin Login Modal -->
   <div class="modal-backdrop" id="loginModal" aria-hidden="true">
     <div class="modal" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
       <h2 id="loginModalTitle">تسجيل دخول الأدمن</h2>
@@ -685,7 +691,6 @@ Analyzing
     let inventory = [];
     let searchQuery = '';
 
-    // DOM Elements
     const bodyEl = document.body;
     const sessionStatusBadge = document.getElementById('sessionStatusBadge');
     const openLoginBtn = document.getElementById('openLoginBtn');
@@ -714,7 +719,6 @@ Analyzing
     const exportExcelBtn = document.getElementById('exportExcelBtn');
     const printBtn = document.getElementById('printBtn');
 
-    // Persistent Admin Session Helpers (stays active until manual logout)
     function saveAdminSession(username) {
       const payload = {
         isAuthenticated: true,
@@ -777,7 +781,6 @@ Analyzing
       loginModal.setAttribute('aria-hidden', 'true');
     }
 
-    // Inventory Persistence
     function loadInventory() {
       try {
         const raw = localStorage.getItem(INVENTORY_STORAGE_KEY);
@@ -807,7 +810,7 @@ Analyzing
     }
 
     function escapeRegExp(str) {
-      return str.replace(/[.*+?^${}()|[\]\]/g, '\$&');
+      return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     }
 
     function highlightText(text, query) {
@@ -927,7 +930,6 @@ Analyzing
       }
     };
 
-    // Export to Excel (Left-to-Right, English Headers, Centered Cells)
     function exportToExcel() {
       if (typeof XLSX === 'undefined') {
         alert('مكتبة تصدير Excel غير متاحة حالياً.');
@@ -1010,7 +1012,6 @@ Analyzing
       XLSX.writeFile(wb, 'Mimar_Electrical_Inventory.xlsx');
     }
 
-    // Event Listeners
     openLoginBtn.addEventListener('click', openLoginModal);
     closeLoginBtn.addEventListener('click', closeLoginModal);
 
@@ -1081,7 +1082,6 @@ Analyzing
     exportExcelBtn.addEventListener('click', exportToExcel);
     printBtn.addEventListener('click', () => window.print());
 
-    // Initial Boot
     loadInventory();
     applyAdminUI(Boolean(getAdminSession()));
   </script>
